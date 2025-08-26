@@ -13,6 +13,11 @@ import Settings from '../pages/dashboard/Settings';
 import ProfileSettings from '../components/settings/ProfileSettings';
 import SettingsLayout from '../components/settings/SettingsLayout';
 import PreferencesSettings from '../components/settings/PreferencesSettings';
+import TailorTool from '../components/ai-tools/TailorTool';
+import CoverLetterTool from '../components/ai-tools/CoverLetterTool';
+import InterviewPrepTool from '../components/ai-tools/InterviewPrepTool';
+import SecuritySettings from '../components/settings/SecuritySettings';
+import SubscriptionSettings from '../components/settings/SubscriptionSettings';
 
 const AppRouter = () => {
   return (
@@ -26,6 +31,11 @@ const AppRouter = () => {
       <Route path="/settings" element={<DashboardLayout><Settings /></DashboardLayout>} />
 <Route path="/settings/profile" element={<DashboardLayout><SettingsLayout><ProfileSettings /></SettingsLayout></DashboardLayout>} />
 <Route path="/settings/preferences" element={<DashboardLayout><SettingsLayout><PreferencesSettings /></SettingsLayout></DashboardLayout>} />{/* You can add more routes here later */}
+    <Route path="/ai-tools/tailor" element={<DashboardLayout><AIToolsLayout><TailorTool /></AIToolsLayout></DashboardLayout>} />
+<Route path="/ai-tools/cover-letter" element={<DashboardLayout><AIToolsLayout><CoverLetterTool /></AIToolsLayout></DashboardLayout>} />
+<Route path="/ai-tools/interview-prep" element={<DashboardLayout><AIToolsLayout><InterviewPrepTool /></AIToolsLayout></DashboardLayout>} />
+  <Route path="/settings/security" element={<DashboardLayout><SettingsLayout><SecuritySettings /></SettingsLayout></DashboardLayout>} />
+<Route path="/settings/subscription" element={<DashboardLayout><SettingsLayout><SubscriptionSettings /></SettingsLayout></DashboardLayout>} />  
     </Routes>
   );
 };
